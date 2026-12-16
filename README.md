@@ -14,7 +14,7 @@
 Google Sheets
 
 ## 3. Planilha do squad
-LINK_DA_PLANILHA (compartilhada como "Qualquer pessoa com o link: Leitor")
+https://docs.google.com/spreadsheets/d/1Z6Y6Zw8AvaMAGlkSePmda1-EEALNNWzUpTl88oZDdrg/edit (compartilhada como "Qualquer pessoa com o link: Leitor")
 
 ## 4. Como fizemos
 - **Tratamento das vendas:** remoção de duplicatas, padronização de setores e faixas horárias, conversão de "R$ 710,78" para número, conferência com a aba LEIA-ME.
