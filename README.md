@@ -62,7 +62,7 @@ Fila e Pagamento aparecem logo atrás de Estoque no ponto crítico (3 relatos ca
 ## 8. Recomendações para a diretoria
 1. Reforçar o estoque da Praça de Alimentação antes das 20h, principalmente dos pratos mais procurados (arroz de cuxá, camarão, peixe e caranguejo), com reposição programada no pico das 20h às 22h, quando o estoque zerou em todos os registros.
 2. Criar um plano de contingência para o sistema de pagamento e de fichas: o sistema falhou às 21h nos dois dias (26 e 25 transações recusadas em meia hora), então é preciso testar a carga antes do evento e ter maquininhas e caixas de reserva para o pico.
-3. Manter todos os caixas abertos nos horários de pico (na Praça, os caixas caíram de 6 para 4 às 20h30 no dia 14) e reforçar o Bar Central das 18h às 20h, onde só havia 2 caixas abertos e a fila foi o principal motivo das desistências.
+3. Manter todos os caixas abertos nos horários de pico (na Praça, os caixas caíram de 6 para 4 às 20h30 no dia 14) e reforçar o Bar Central das 18h às 20h, onde quase sempre havia só 2 caixas abertos (6 das 8 meias horas) e a fila foi o principal motivo das desistências.
 
 ## Arquivos de apoio
 - `analise/cruzamento.csv`: tabela cruzada por setor e faixa horária (vendas, recusadas, relatos, variação).
