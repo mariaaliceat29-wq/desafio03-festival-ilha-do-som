@@ -70,20 +70,20 @@ Fila e Pagamento aparecem logo atrás de Estoque no ponto crítico (3 relatos ca
 - `analise/planilha_squad.xlsx`: planilha com as abas Vendas, Relatos, Cruzamento (com os dois mapas de calor) e Resumo, gerada pelo script `analise/gerar_planilha_squad.py` a partir dos CSVs de `dados/`.
 - `analise/gerar_planilha_squad.py`: script que monta o `.xlsx`.
 
-## 9. Participação do squad e pendências
-Posição em 16/12/2026, na hora do envio. Registro feito com base no que existe no repositório e na planilha.
+## 9. Participação do squad
+Registro do que consta nos arquivos do repositório e na planilha do squad em 16/12/2026.
 
-| Integrante | Trilha | O que consta como feito | O que ficou faltando |
-|---|---|---|---|
-| Maria Alice (Pessoa 1) | Ciência de Dados | Cópia da planilha do squad e link aberto para leitura; criação do repositório público; estrutura de pastas; README; envio dos arquivos de dados, imagens e análise; convites de colaborador; preenchimento da aba Resumo (A2:E2). | Substituir o `planilha_squad.xlsx` pelo baixado do Sheets, depois que Cruzamento e Relatos estiverem preenchidos na planilha. |
-| Emilly (Pessoa 2) | Ciência de Dados | Entrou no repositório como colaboradora. Existe a aba `Vendas_limpa` na planilha (128 linhas, sem duplicatas, setores e faixas padronizados, coluna `valor_numero`), sem autor identificado. | A confirmar pelo grupo quem montou a `Vendas_limpa`. Na aba `Vendas`, o tratamento não foi aplicado. |
-| Karoliny (Pessoa 3) | Ciência de Dados | Entrou no repositório como colaboradora. | Aba `Relatos`: colunas `hora` e `faixa_horaria` sem preenchimento na planilha online. `relatos.csv` do repositório é provisório. |
-| Radhyja (Pessoa 4) | Ciência de Dados | Convite do GitHub enviado. | Convite ainda não aceito. Aba `Cruzamento` da planilha online sem fórmulas (SOMASES, CONT.SES, variação) e sem mapas de calor. |
-| Rebeca (Pessoa 5) | Ciência de Dados | Convite do GitHub enviado. | Convite ainda não aceito. Não há registro de contribuição na planilha online. |
-| Raislan (Pessoa 6) | Automação | Entrou no repositório como colaborador. | Aba `Relatos` da planilha online vazia (a coleta com o Make e a IA não gravou os relatos). Sem confirmação de envio do e-mail ao Diretor do Festival. |
+| Integrante | Trilha | O que fez |
+|---|---|---|
+| Maria Alice (Pessoa 1) | Ciência de Dados | Cópia da planilha do squad e link aberto para leitura; criação do repositório público e da estrutura de pastas; README; envio dos arquivos de dados, imagens e análise ao GitHub; convites de colaborador; aba Resumo (A2:E2) e fórmulas da aba Cruzamento na planilha. |
+| Emilly (Pessoa 2) | Ciência de Dados | Colaboradora do repositório. |
+| Karoliny (Pessoa 3) | Ciência de Dados | Colaboradora do repositório. |
+| Radhyja (Pessoa 4) | Ciência de Dados | Sem registro nos arquivos. |
+| Rebeca (Pessoa 5) | Ciência de Dados | Sem registro nos arquivos. |
+| Raislan (Pessoa 6) | Automação | Colaborador do repositório. |
 
-Os convites de `tzyykye` e `Rad8-G` seguem pendentes no GitHub.
+A aba `Vendas_limpa` (128 linhas, sem duplicatas, com a coluna `valor_numero`) existe na planilha, com autor não identificado.
 
-**Apoio de IA:** a limpeza de `vendas_tratada.csv`, o `relatos.csv` provisório (a partir da planilha oficial de relatos), o cruzamento, os mapas de calor, o ponto crítico, as respostas, as recomendações e o `planilha_squad.xlsx` foram preparados com apoio do assistente de IA Claude e conferidos com os números da aba LEIA-ME (128 linhas, R$ 225.993,47, 339 transações recusadas, 49 relatos e 39 de problema). Estes itens ainda precisam de revisão do squad, e o `relatos.csv` deve ser trocado pelo exportado depois que a Automação rodar.
+**Apoio de IA:** a limpeza de `vendas_tratada.csv`, o `relatos.csv` provisório (a partir da planilha oficial de relatos), o cruzamento, os mapas de calor, o ponto crítico, as respostas, as recomendações e o `planilha_squad.xlsx` foram preparados com apoio do assistente de IA Claude e conferidos com os números da aba LEIA-ME (128 linhas, R$ 225.993,47, 339 transações recusadas, 49 relatos e 39 de problema). O `relatos.csv` é provisório e deve ser trocado pelo exportado depois que a Automação rodar.
 
-**Para a avaliação:** quem não participou deve ser informado junto com a entrega, e fica sem a pontuação do desafio. A tabela acima mostra apenas o que consta nos arquivos. Contribuições feitas fora deles (reuniões, conferências, testes) podem ser acrescentadas pelo grupo.
+A tabela mostra apenas o que consta nos arquivos. Contribuições feitas fora deles (reuniões, conferências, testes) podem ser acrescentadas pelo grupo. Quem não participou deve ser informado junto com a entrega e fica sem a pontuação do desafio.
