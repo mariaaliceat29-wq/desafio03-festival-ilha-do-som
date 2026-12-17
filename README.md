@@ -67,3 +67,5 @@ Fila e Pagamento aparecem logo atrás de Estoque no ponto crítico (3 relatos ca
 ## Arquivos de apoio
 - `analise/cruzamento.csv`: tabela cruzada por setor e faixa horária (vendas, recusadas, relatos, variação).
 - `analise/conferencia_cruzamento.py`: script que reproduz o cruzamento, os mapas e o ponto crítico a partir dos CSVs.
+- `analise/planilha_squad.xlsx`: planilha com as abas Vendas, Relatos, Cruzamento (com os dois mapas de calor) e Resumo, gerada pelo script `analise/gerar_planilha_squad.py` a partir dos CSVs de `dados/`.
+- `analise/gerar_planilha_squad.py`: script que monta o `.xlsx`.
