@@ -3,12 +3,12 @@
 ## 1. Squad
 | Integrante | Trilha |
 |---|---|
-| Pessoa 1 (NOME) | Ciência de Dados |
-| Pessoa 2 (NOME) | Ciência de Dados |
-| Pessoa 3 (NOME) | Ciência de Dados |
-| Pessoa 4 (NOME) | Ciência de Dados |
-| Pessoa 5 (NOME) | Ciência de Dados |
-| Pessoa 6 (NOME) | Automação |
+| Maria Alice | Ciência de Dados |
+| Emilly | Ciência de Dados |
+| Karoliny | Ciência de Dados |
+| Radhyja | Ciência de Dados |
+| Rebeca | Ciência de Dados |
+| Raislan | Automação |
 
 ## 2. Ferramenta usada
 Google Sheets
